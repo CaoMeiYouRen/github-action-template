@@ -58,8 +58,8 @@ importers:
         specifier: ^10.1.0
         version: 10.1.0
       cz-conventional-changelog:
-        specifier: ^6.1.0
-        version: 6.1.0(@types/node@26.6.11)(typescript@6.0.3)
+        specifier: ^6.1.1
+        version: 6.1.1(@types/node@26.6.11)(typescript@6.0.3)
       debug:
         specifier: ^4.4.3
         version: 4.4.3(supports-color@7.2.0)
@@ -1132,8 +1132,8 @@ packages:
     resolution: {integrity: sha512-x8dy3RnvYdlUcPOjkEHqozhiwzKNSq7GcPuXFbnyMOCHxX8V3OgIg/pYuabl2sbUPfIJaeAQB7PMOK8DFIdoRA==}
     engines: {node: '>=12'}
 
-  cz-conventional-changelog@6.1.0:
-    resolution: {integrity: sha512-mJXFKJux6UDh6frb1nhBUq2cG7VI9O1IAW3xnbkpCsvTXxKzPbo3ZdxuYqrByPq/Tn7c7eC2yYUkDtbfytE1hw==}
+  cz-conventional-changelog@6.1.1:
+    resolution: {integrity: sha512-nbmf8ZZDA2xBFOl+ieBT2GQpUeSUlveumbJtGDZShXFhYz8khHDCmxxRDiOZ6aBijjkUcXoZ9Wuq0VB388I6IA==}
     engines: {node: ^22.23.5 || ^24.22.3 || >=26.13.1}
 
   debug@4.4.3:
@@ -1842,6 +1842,7 @@ packages:
   marked-terminal@7.3.0:
     resolution: {integrity: sha512-t4rBvPsHc57uE/2nJOLmMbZCQ4tgAccAED3ngXQqW6g+TxA488JzJ+FK3lQkzBQOI1mRV/r/Kq+1ZlJ4D0owQw==}
     engines: {node: '>=16.0.0'}
+    deprecated: Contains a bug, please upgrade to 7.3.1
     peerDependencies:
       marked: '>=1 <16'
 
@@ -3909,7 +3910,7 @@ snapshots:
     dependencies:
       type-fest: 1.4.0
 
-  cz-conventional-changelog@6.1.0(@types/node@26.6.11)(typescript@6.0.3):
+  cz-conventional-changelog@6.1.1(@types/node@26.6.11)(typescript@6.0.3):
     dependencies:
       '@commitizen/config': 1.0.1
       '@inquirer/prompts': 8.8.2(@types/node@26.6.11)
